@@ -128,6 +128,11 @@ docker-compose up -d
 ![alt text](2.png) 
 ![alt text](3.png) 
 ![alt text](4.png)
+
+
+https://github.com/user-attachments/assets/50b995ba-511c-4fd7-9810-a4e315d0928d
+
+
 ## License
 
 MIT
